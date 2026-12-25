@@ -152,8 +152,8 @@ I'm a **Computer Engineering** student focused on shipping full-stack products a
 
 Always down to talk **LLM evaluation, RAG architecture, full-stack systems, or internship roles**.
 
-- 📧 Email: `your-email@example.com`
-- 💼 LinkedIn: `linkedin.com/in/YOUR-HANDLE`
+- 📧 Email: `omnavale128@gmail.com`
+- 💼 LinkedIn: `www.linkedin.com/in/omnavale`
 
 <div align="center">
 
