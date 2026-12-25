@@ -3,12 +3,7 @@
 # Hey, I'm Om Navale 👋
 
 **Full-Stack Developer · AI & LLM Engineer**  
-*Building intelligent web applications, RAG pipelines, and agentic systems that solve real-world problems.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-OmNavale09-181717?style=for-the-badge&logo=github)](https://github.com/OmNavale09)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR-HANDLE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-00C7B7?style=for-the-badge&logo=vercel)](https://your-portfolio-url.com)
-[![Open to Internships](https://img.shields.io/badge/Internships-Open%20to%20SWE%20%26%20AI-2EA44F?style=for-the-badge)](#)
+*Building intelligent web applications, RAG pipelines, and agentic systems that solve real-world problems.
 
 <!-- Optional dynamic typing banner: swap or remove if you prefer static badges -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=7AA2F7&center=true&vCenter=true&width=720&lines=MERN+Stack+%2B+FastAPI%2FFlask+Builder;RAG+%26+Multi-Agent+LLM+Architect;India+Innovates+2026+Finalist" alt="Typing SVG" />
