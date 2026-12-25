@@ -1,157 +1,162 @@
+<div align="center">
 
+# Hey, I'm Om Navale 👋
 
-\<div align="center">
+**Full-Stack Developer · AI & LLM Engineer**  
+*Building intelligent web applications, RAG pipelines, and agentic systems that solve real-world problems.*
 
-# Hey, I'm Om Navale! 👋
+[![GitHub](https://img.shields.io/badge/GitHub-OmNavale09-181717?style=for-the-badge&logo=github)](https://github.com/OmNavale09)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR-HANDLE)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-00C7B7?style=for-the-badge&logo=vercel)](https://your-portfolio-url.com)
+[![Open to Internships](https://img.shields.io/badge/Internships-Open%20to%20SWE%20%26%20AI-2EA44F?style=for-the-badge)](#)
 
-### Full-Stack Developer | AI & LLM Engineer
+<!-- Optional dynamic typing banner: swap or remove if you prefer static badges -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=7AA2F7&center=true&vCenter=true&width=720&lines=MERN+Stack+%2B+FastAPI%2FFlask+Builder;RAG+%26+Multi-Agent+LLM+Architect;India+Innovates+2026+Finalist" alt="Typing SVG" />
 
-**Building intelligent applications that solve real-world problems.**
-
-
-\
-
-
-\</div>
+</div>
 
 ---
 
 ## 🚀 About Me
 
-I'm a Computer Engineering student passionate about building **full-stack applications, AI-powered systems, and intelligent solutions using LLMs.**
+I'm a **Computer Engineering** student focused on shipping full-stack products and grounded AI systems—moving past thin wrapper APIs into retrieval, orchestration, and voice-enabled UX.
 
-- 💻 Building scalable web applications with the MERN stack.
-- 🤖 Exploring LLMs, RAG pipelines, AI orchestration, and intelligent systems.
-- 🧠 Strengthening my problem-solving skills through Data Structures & Algorithms.
-- 🔍 Interested in building practical AI products beyond simple API integrations.
-- 🏆 Hackathon finalist with experience developing real-world AI solutions.
-- 🎯 Currently looking for Software Development & AI Engineering internship opportunities.
+- 💻 **Full-Stack Engineering:** Scalable web apps with React, Node.js/Express, Flask, FastAPI, MongoDB, and PostgreSQL.
+- 🤖 **Applied AI & Agents:** RAG pipelines, embeddings, vector search, and multi-agent workflows.
+- 🧠 **CS Fundamentals:** Active problem-solving in Data Structures & Algorithms.
+- 🏆 **Hackathon Builder:** Finalist experience taking prototypes from idea to live demo.
+- 🎯 **Currently Seeking:** Software Development & AI Engineering internships.
 
-**My philosophy:** Don't just build applications. Build solutions that matter.
+> *"Don't just build applications. Build solutions that matter."*
 
 ---
 
 ## 🛠️ Tech Stack
 
-\<div align="center">
+<div align="center">
 
-### Programming Languages
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,python,js,java" alt="C++, Python, JavaScript, Java" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" alt="React, HTML, CSS, Tailwind" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi" alt="Node.js, Express, Flask, FastAPI" /> |
+| **Databases & DevOps** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,sqlite,git,github,postman,vscode" alt="MongoDB, PostgreSQL, SQLite, Git, GitHub, Postman, VS Code" /> |
 
-\<img src="[https://skillicons.dev/icons?i=cpp,python,js,java](https://skillicons.dev/icons?i=cpp,python,js,java)" />
+<br/>
 
-### Frontend Development
+**AI, RAG & Orchestration**
 
-\<img src="[https://skillicons.dev/icons?i=react,html,css,tailwind](https://skillicons.dev/icons?i=react,html,css,tailwind)" />
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-7B61FF?style=for-the-badge&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-5B47FB?style=for-the-badge&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
-### Backend Development
-
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,flask,fastapi](https://skillicons.dev/icons?i=nodejs,express,flask,fastapi)" />
-
-### Databases & Tools
-
-\<img src="[https://skillicons.dev/icons?i=mongodb,postgres,sqlite,git,github,postman,vscode](https://skillicons.dev/icons?i=mongodb,postgres,sqlite,git,github,postman,vscode)" />
-
-### AI & Machine Learning
-
-\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/CrewAI-7B61FF?style=for-the-badge&logoColor=white](https://img.shields.io/badge/CrewAI-7B61FF?style=for-the-badge\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logoColor=white](https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/ChromaDB-5B47FB?style=for-the-badge&logoColor=white](https://img.shields.io/badge/ChromaDB-5B47FB?style=for-the-badge\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)" />
-
-\</div>
+</div>
 
 ---
 
 ## 🌟 Featured Projects
 
-### ⚖️ [Lexora](https://github.com/OmNavale09/Lexora)
-
-**Cited Legal Research Assistant | RAG | LLM Orchestration**
-
-An AI-powered legal research assistant focused on Indian IT and data protection laws.
-
-- Retrieves relevant legal provisions from uploaded legal documents.
-- Provides evidence-backed answers with section references and supporting extracts.
-- Uses ChromaDB, embeddings, LangChain, and CrewAI.
-- Built with React, Node.js, Flask, and PostgreSQL.
-
-### 🌍 [CityLens AI](https://github.com/OmNavale09/CityLens-AI)
-
-**AI-Powered Travel Companion | MERN | LangChain**
-
-An intelligent travel companion designed to make exploring cities smarter.
-
-- AI-powered landmark recognition and travel recommendations.
-- Personalized itinerary generation.
-- Interactive maps and navigation.
-- Voice interactions using ElevenLabs.
-
-### 📄 [DocsChat AI](https://github.com/OmNavale09/DocsChat-AI)
-
-**Document Intelligence | RAG | CrewAI**
-
-An AI-powered document assistant that helps users understand and edit DOCX documents through natural language.
-
-- Document analysis and contextual question answering.
-- Multi-stage document processing with specialized CrewAI agents.
-- Context-aware editing through conversational interactions.
-- ChromaDB vector search and Gemini integration.
-
-### 🎙️ Natalie Interview Bot
-
-**AI Interview Assistant | Speech AI | Flask**
-
-An AI-powered interview experience combining conversational AI and voice technologies.
-
-- AI-generated interview questions and responses.
-- Speech-to-text using AssemblyAI.
-- Text-to-speech using Murf.
-- Gemini-powered conversational interactions.
-
----
-
-## 🏆 Achievements
-
-- 🥉 **3rd Place – State Level Competition**
-- 🏅 **India Innovates 2026 – Finalist**
-- 🚀 Developed and presented AI-powered solutions at hackathons.
-- 💡 Experience building full-stack applications integrating LLMs, RAG, and AI orchestration.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚖️ Lexora</h3>
+      <p><strong>Cited Legal Research Assistant</strong></p>
+      <p>Grounded research assistant for Indian IT and data protection laws with section-level citations and supporting extracts.</p>
+      <ul>
+        <li>Document ingestion, embeddings &amp; ChromaDB retrieval</li>
+        <li>Multi-step orchestration with LangChain &amp; CrewAI</li>
+        <li><code>React</code> · <code>Node.js</code> · <code>Flask</code> · <code>PostgreSQL</code></li>
+      </ul>
+      <p><a href="https://github.com/OmNavale09/lexora">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌍 CityLens AI</h3>
+      <p><strong>AI-Powered Travel Companion</strong></p>
+      <p>Smart city exploration combining landmark recognition, personalized itineraries, maps, and voice interaction.</p>
+      <ul>
+        <li>Context-aware recommendations &amp; navigation flow</li>
+        <li>Conversational voice layer via ElevenLabs</li>
+        <li><code>MERN</code> · <code>LangChain</code> · <code>ElevenLabs</code></li>
+      </ul>
+      <p><a href="https://github.com/OmNavale09/citylens-ai">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📄 DocsChat AI</h3>
+      <p><strong>Conversational DOCX Intelligence</strong></p>
+      <p>Analyze, query, and edit Word documents through natural language using specialized agent stages.</p>
+      <ul>
+        <li>ChromaDB semantic search + Gemini reasoning</li>
+        <li>Multi-agent CrewAI pipeline for section edits</li>
+        <li><code>RAG</code> · <code>CrewAI</code> · <code>ChromaDB</code> · <code>Gemini</code></li>
+      </ul>
+      <p><a href="https://github.com/OmNavale09/docs-chat-ai">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎙️ Natalie Interview Bot</h3>
+      <p><strong>Real-Time Voice Interview Coach</strong></p>
+      <p>End-to-end mock interview platform pairing adaptive Gemini prompts with low-latency speech pipelines.</p>
+      <ul>
+        <li>Speech-to-text via AssemblyAI</li>
+        <li>Natural voice synthesis via Murf</li>
+        <li><code>Flask</code> · <code>Gemini</code> · <code>AssemblyAI</code> · <code>Murf</code></li>
+      </ul>
+      <p><a href="https://github.com/OmNavale09/natalie-interview-bot">Repository</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## 🏆 Achievements & Highlights
 
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=OmNavale09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=OmNavale09\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=OmNavale09&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=OmNavale09\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=OmNavale09&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=OmNavale09\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+| Recognition | Context |
+| :--- | :--- |
+| 🏅 **Finalist** | **India Innovates 2026** — Built and pitched applied AI architecture under competition constraints |
+| 🥉 **3rd Place** | **State-Level Competition** — Recognized for execution, usability, and technical depth |
+| ⚡ **Shipped Systems** | End-to-end full-stack apps combining RAG, agent orchestration, and speech APIs |
 
 ---
 
-## 🐍 Contribution Graph
+## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
+<a href="https://github.com/OmNavale09">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=OmNavale09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Om Navale GitHub Stats" />
+</a>
+<a href="https://github.com/OmNavale09">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmNavale09&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</a>
 
+<br/>
 
-\</div>
+<a href="https://github.com/OmNavale09">
+  <img width="68%" src="https://streak-stats.demolab.com?user=OmNavale09&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</a>
+
+<br/>
+
+<!-- Contribution Graph via GitHub Actions snake SVG (see note below) -->
+<img src="https://raw.githubusercontent.com/OmNavale09/OmNavale09/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+
+</div>
 
 ---
 
-## 🤝 Let's Connect!
+## 🤝 Let's Connect
 
-I'm always interested in collaborating on exciting projects, exploring new technologies, and connecting with fellow developers.
+Always down to talk **LLM evaluation, RAG architecture, full-stack systems, or internship roles**.
 
-\<div align="center">
+- 📧 Email: `your-email@example.com`
+- 💼 LinkedIn: `linkedin.com/in/YOUR-HANDLE`
 
+<div align="center">
 
+<sub>"Turning ideas into intelligent solutions, one commit at a time." · ⭐ Thanks for stopping by!</sub>
 
-
-
-### 💭 "Turning ideas into intelligent solutions, one commit at a time."
-
-**Thanks for visiting! ⭐**
-
-\</div>
+</div>
